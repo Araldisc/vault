@@ -1,4 +1,5 @@
 ---
+nascimento: 1998-11-14
 tags:
   - pessoa
 ---

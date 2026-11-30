@@ -1,4 +1,5 @@
 ---
+nascimento: 1979-12-01
 tags:
   - pessoa
 ---

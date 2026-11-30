@@ -2,5 +2,6 @@
   "newFileLocation": "folder",
   "newFileFolderPath": "00 Inbox",
   "attachmentFolderPath": "Anexos",
-  "alwaysUpdateLinks": true
+  "alwaysUpdateLinks": true,
+  "promptDelete": false
 }

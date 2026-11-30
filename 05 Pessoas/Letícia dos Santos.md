@@ -1,4 +1,5 @@
 ---
+nascimento: 1994-06-23
 tags:
   - pessoa
 aliases:

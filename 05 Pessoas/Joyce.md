@@ -1,4 +1,5 @@
 ---
+nascimento: 1992-06-19
 tags:
   - pessoa
 ---

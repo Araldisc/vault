@@ -6,7 +6,7 @@ atualizado: 2026-11-30
 
 # Taxas de maquininha (Belezinha)
 
-Taxa cadastrada no Trinks (Configurações > Formas de pagamento) tem que bater com a tabela da Pagar.me. Padrão único pra todas as clínicas. Ver [[Stack de ferramentas]] e [[Unidades]].
+Taxa cadastrada no Trinks (Configurações > Formas de pagamento) tem que bater com a tabela da Pagar.me. Padrão único pra todas as clínicas. Ver [[Stack de ferramentas]]
 
 ## Regra
 - Referência: PDF "Taxas e Prazos Chip físico" da Pagar.me, emitido em 30/11/2026 (unidade [[Balneário Camboriú]])

@@ -1,11 +1,12 @@
 ---
+nascimento: 1991-11-25
 tags:
   - pessoa
 aliases:
-  - Daniele Goulart
-  - Daniele
+  - Daniela Goulart
+  - Daniela
 ---
-# Dani (Daniele Goulart)
+# Dani (Daniela Goulart)
 
 - Podóloga **líder** de [[Guabiruba]] (sempre chamada de Dani)
 - **Sócia de Guabiruba com 33%**

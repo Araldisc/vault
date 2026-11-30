@@ -1,4 +1,5 @@
 ---
+nascimento: 1985-12-15
 tags:
   - pessoa
 aliases:

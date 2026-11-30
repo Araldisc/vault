@@ -43,16 +43,16 @@ aliases:
 | Jackson | Social media | |
 
 ## Itajaí
-| Pessoa | Função | Obs. |
-|---|---|---|
-| Paula | Podóloga **líder** | |
-| Anne | Podóloga | |
-| Gabriela Eduarda | Podóloga | |
-| Rose | Podóloga | Meio período, dias específicos |
-| Deleusa | Manicure | |
-| Jessica | Manicure | |
-| Kellyn | Recepção | |
-| [[Gisele]] | Sócia | |
+| Pessoa           | Função             | Obs.                           |
+| ---------------- | ------------------ | ------------------------------ |
+| Paula            | Podóloga **líder** |                                |
+| Anne             | Podóloga           |                                |
+| Gabriela Eduarda | Podóloga           |                                |
+| Rose             | Podóloga           | Meio período, dias específicos |
+| Deleusa          | Manicure           |                                |
+| Jessica          | Manicure           |                                |
+| Kellyn           | Recepção           |                                |
+| [[Gisele]]       | Sócia              |                                |
 
 ## Guabiruba
 | Pessoa | Função | Obs. |
@@ -74,9 +74,9 @@ aliases:
 | [[Joyce]] | Podóloga | Atende às segundas-feiras |
 
 ## Balneário Camboriú
-| Pessoa | Função | Obs. |
-|---|---|---|
-| [[Jaqueline da Silva]] | Podóloga **líder** | Veio de Brusque; sócia (10%) |
-| Ariane | Podóloga | |
-| Patricia | Manicure | |
-| [[Eduarda]] | Recepção | Prima do [[Fábio]], veio de Curitiba pra tocar BC |
+| Pessoa                 | Função             | Obs.                                              |
+| ---------------------- | ------------------ | ------------------------------------------------- |
+| [[Jaqueline da Silva]] | Podóloga **líder** | Veio de Brusque; sócia (10%)                      |
+| Ariana                 | Podóloga           |                                                   |
+| Patricia               | Manicure           |                                                   |
+| [[Eduarda]]            | Recepção           | Prima do [[Fábio]], veio de Curitiba pra tocar BC |
