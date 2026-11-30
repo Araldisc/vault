@@ -1,0 +1,11 @@
+filters:
+  and:
+    - file.inFolder("02 Projetos")
+views:
+  - type: table
+    name: Projetos
+    order:
+      - file.name
+      - status
+      - unidade
+      - atualizado

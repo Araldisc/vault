@@ -1,0 +1,6 @@
+{
+  "folder": "01 Diário",
+  "template": "Templates/Diário",
+  "format": "YYYY-MM-DD",
+  "autorun": false
+}
