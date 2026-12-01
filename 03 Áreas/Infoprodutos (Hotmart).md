@@ -14,4 +14,4 @@ tags:
 - [[Curso Onicofose (Hotmart)]]
 
 ## Ideias
--
+- [[Plano - Escada de produtos para podólogas]] (rascunho, base: [[Pesquisa - Preços de cursos para podólogas]])
