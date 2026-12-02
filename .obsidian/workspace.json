@@ -11,10 +11,28 @@
             "id": "beea44e0daee23f8",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "02 Projetos/Festa de fim de ano.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "Nova aba"
+              "title": "Festa de fim de ano"
+            }
+          },
+          {
+            "id": "a69462ec62525fc1",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "01 Diário/2026-11-27.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "2026-11-27"
             }
           }
         ]
@@ -172,6 +190,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Abrir a troca rápida": false,
       "graph:Abrir visualização em gráfico": false,
       "canvas:Criar novo canvas": false,
@@ -183,41 +202,42 @@
   },
   "active": "beea44e0daee23f8",
   "lastOpenFiles": [
+    "05 Pessoas/Leo (Selfit).md",
+    "05 Pessoas/Nadim Farid.md",
+    "01 Diário/2026-11-27.md",
+    "02 Projetos/BC - Diagnóstico financeiro.md",
+    "05 Pessoas/Eduarda.md",
+    "04 Recursos/Equipe da rede.md",
+    "04 Recursos/Quadro societário.md",
+    "04 Recursos/Taxas de maquininha (Belezinha).md",
+    "00 Inbox/Unidade.md",
+    "00 Inbox/Unidades.md",
+    "Sem título 1.canvas",
+    "03 Áreas/Unidades/Brusque.md",
+    "Sem título.canvas",
+    "Início.md",
+    "03 Áreas/Unidades/Guabiruba.md",
+    "05 Pessoas/Joyce.md",
     "99 Arquivo/Lançamento Blumenau.md",
     "03 Áreas/Metas da rede.md",
     "_LEIA-ME Claude.md",
     "Templates/Reunião.md",
     "04 Recursos/CNPJs PodoMedic.md",
-    "Início.md",
-    "05 Pessoas/Leo (Selfit).md",
-    "03 Áreas/Unidades/Guabiruba.md",
     "99 Arquivo/Remarketing manicure 60 dias.md",
     "99 Arquivo/Teste Tintim em BC.md",
     "99 Arquivo/Gravação Live Unha Encravada.md",
     "99 Arquivo/Laser Ilib - conserto.md",
     "05 Pessoas/Daiane Fuck.md",
-    "05 Pessoas/Eduarda.md",
     "05 Pessoas/Letícia dos Santos.md",
-    "04 Recursos/Equipe da rede.md",
     "03 Áreas/Unidades/sedJaROCa",
     "sedWuL2NK",
     "sedHl2GgD",
     "05 Pessoas/sedQwvBRB",
     "03 Áreas/Unidades/sedHhufHI",
     "03 Áreas/Clô (NeoHug).md",
-    "04 Recursos/Modelo operacional.md",
-    "05 Pessoas/Gustavo (WeScale).md",
-    "05 Pessoas/Nadim Farid.md",
-    "02 Projetos/Parceria WeScale.md",
-    "99 Arquivo/Reunião WeScale.md",
-    "05 Pessoas/Dani.md",
-    "05 Pessoas/Jaqueline da Silva.md",
-    "05 Pessoas/Rosane Pereira.md",
-    "05 Pessoas/Gisele.md",
     "00 Inbox/Sem título 1.base",
     "00 Inbox/Sem título.base",
     "00 Inbox/Sem título 2.base",
-    "Sem título.canvas",
     "01 Diário/sed23F8rC",
     "sedrXoSw6"
   ]
