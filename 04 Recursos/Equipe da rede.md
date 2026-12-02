@@ -1,5 +1,5 @@
 ---
-atualizado: 2026-11-27
+atualizado: 2026-12-02
 tags:
   - recurso
   - equipe
@@ -19,7 +19,7 @@ aliases:
 | [[Itajaí]] | Franqueada | 3 | 2 | 4 (Rose meio período) | 2 | Kellyn |
 | [[Guabiruba]] | Franqueada | 2 | 2 | 3 | 2 | Milena |
 | [[Blumenau]] | Própria | 3 (2 usáveis) | 3 | 1 fixa + Joyce (seg) + Rosane 1x/sem | Jhonny | Letícia (responsável) |
-| [[Balneário Camboriú]] | Própria | 3 | 2 | 2 | 1 | Eduarda |
+| [[Balneário Camboriú]] | Própria | 3 | 2 | 2 | 2 | Eduarda |
 
 ## Pipeline de podólogas (manicures se formando)
 | Pessoa | Hoje | Forma em | Destino |
@@ -79,4 +79,5 @@ aliases:
 | [[Jaqueline da Silva]] | Podóloga **líder** | Veio de Brusque; sócia (10%)                      |
 | Ariana                 | Podóloga           |                                                   |
 | Patricia               | Manicure           |                                                   |
+| Annia                  | Manicure           | Nova (entrou dez/2026). Cubana, no Brasil há ~4 meses |
 | [[Eduarda]]            | Recepção           | Prima do [[Fábio]], veio de Curitiba pra tocar BC |
